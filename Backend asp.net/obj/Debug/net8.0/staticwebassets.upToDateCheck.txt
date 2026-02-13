@@ -1,0 +1,7 @@
+wwwroot\images\coolie.jpg
+wwwroot\images\f1.jpg
+wwwroot\images\empuraan.jpeg
+wwwroot\images\war2.jpeg
+wwwroot\images\sarzameen.jpeg
+wwwroot\images\3bhk.jpeg
+wwwroot\images\ronth.jpeg
